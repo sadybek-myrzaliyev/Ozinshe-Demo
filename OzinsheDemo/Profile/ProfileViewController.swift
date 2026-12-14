@@ -136,34 +136,39 @@ class ProfileViewController: UIViewController {
         }
         
         miniLabel.snp.makeConstraints { make in
+            
             make.centerY.equalTo(personalDataButton.snp.centerY)
-            make.left.equalTo(personalDataButton.snp.right).offset(145)
+            make.right.equalTo(arrowImage.snp.left).offset(-8)
 
         }
         
         
         bottomViewOfPersonalData.snp.makeConstraints { make in
+            
             make.height.equalTo(1)
             make.horizontalEdges.equalToSuperview().inset(24)
-            make.bottom.equalTo(personalDataButton)
+            make.bottom.equalTo(personalDataButton.snp.bottom)
         }
         
         arrowImage.snp.makeConstraints { make in
+            
             make.size.equalTo(16)
             make.centerY.equalTo(personalDataButton)
-            make.right.equalToSuperview().offset(-24)
+            make.right.equalToSuperview().inset(24)
             
             
         }
         
         changePasswordButton.snp.makeConstraints { make in
-            make.top.equalTo(bottomViewOfPersonalData).inset(0)
+            
+            make.top.equalTo(bottomViewOfPersonalData.snp.bottom)
             make.left.equalToSuperview().offset(24)
             make.height.equalTo(64)
             
         }
         
         arrowImage2.snp.makeConstraints { make in
+            
             make.right.equalToSuperview().offset(-24)
             make.size.equalTo(16)
             make.centerY.equalTo(changePasswordButton.snp.centerY)
@@ -177,15 +182,15 @@ class ProfileViewController: UIViewController {
         }
         
         languageSelectionButton.snp.makeConstraints { make in
-            make.top.equalTo(bottomViewOfChangePassword.snp.bottom).offset(0)
+            
+            make.top.equalTo(bottomViewOfChangePassword.snp.bottom)
             make.left.equalToSuperview().offset(24)
             make.height.equalTo(64)
         }
         
         miniLabel2.snp.makeConstraints { make in
             make.centerY.equalTo(languageSelectionButton.snp.centerY)
-            make.right.equalTo(arrowImage3.snp.left).inset(-8)
-            
+            make.right.equalTo(arrowImage3.snp.left).offset(-8)
             
         }
         
@@ -193,7 +198,7 @@ class ProfileViewController: UIViewController {
             
             make.size.equalTo(16)
             make.right.equalToSuperview().inset(24)
-            make.centerY.equalTo(miniLabel2.snp.centerY)
+            make.centerY.equalTo(languageSelectionButton.snp.centerY)
             
         }
         
@@ -205,13 +210,13 @@ class ProfileViewController: UIViewController {
         }
         
         themeSelectionButton.snp.makeConstraints { make in
-            make.top.equalTo(bottomViewOfLanguageSelection)
+            make.top.equalTo(bottomViewOfLanguageSelection.snp.bottom)
             make.left.equalToSuperview().inset(24)
             make.height.equalTo(64)
         }
         
             switchButton.snp.makeConstraints { make in
-            make.right.equalToSuperview().offset(-30)
+            make.right.equalToSuperview().inset(24)
             make.centerY.equalTo(themeSelectionButton.snp.centerY)
         }
         
